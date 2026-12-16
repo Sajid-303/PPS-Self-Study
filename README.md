@@ -13,19 +13,19 @@ This repository contains C programs covering AI-assisted debugging, file handlin
 
  Repository Structure & Assignments
 
-1.Assignment 1(AI Assisted)
+1.Assignment 1(AI Assisted):
 - `assignment1_a.c` – Syntax error fix
 - `assignment1_b.c` – Logical error fix 
 - `assignment1_c.c` – Infinite loop fix
 
- 2.Assignment 2
+ 2.Assignment 2:
 - `assignment2.c` – Basic File I/O (Write & Read)
   
-3.Assignment 3
+3.Assignment 3:
 - `assignment3.c` – Multiple Student Records Handling via Loops
 
-4.Assignment 4
+4.Assignment 4:
 GitHub Version Control Verification   
 
-5.Assignment 5
+5.Assignment 5:
 - `assignment5.c` – AI-commented version of Assignment 3
