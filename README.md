@@ -12,6 +12,7 @@ This repository contains C programs covering AI-assisted debugging, file handlin
 - GitHub: https://github.com/Sajid-303/PPS-Self-Study
 
  📂 Repository Structure
+
 1.Assignment 1(AI Assisted)
 - `assignment1_a.c` – Syntax error fix
 - `assignment1_b.c` – Logical error fix 
