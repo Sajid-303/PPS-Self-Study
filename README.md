@@ -3,7 +3,7 @@
 Welcome to my repository for the Programming Through Problem Solving (PPS) coursework!  
 This repository contains C programs covering AI-assisted debugging, file handling, AI code documentation, and GitHub version control workflows.
 
-👨‍🎓 Student Details
+ Student Details
 -  Name: Sajid Gulab Mullani 
 - Roll Number / PRN: 93
 - Course Name: Programming Through Problem Solving (PPS)
@@ -11,7 +11,7 @@ This repository contains C programs covering AI-assisted debugging, file handlin
 - Academic Year: 2026-2027
 - GitHub: https://github.com/Sajid-303/PPS-Self-Study
 
- 📂 Repository Structure
+  Repository Structure
 
 1.Assignment 1(AI Assisted)
 - `assignment1_a.c` – Syntax error fix
